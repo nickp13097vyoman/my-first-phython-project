@@ -13,3 +13,14 @@ open terminal and use command to run
 
 ,,,bash
 python hello.py 
+
+
+# my python learning journey
+
+welcome to my python repository! here,
+
+## projects list 
+
+**'hello.py'** - my very first python script printing a classic greeting.
+**'calculator.py'** - a command-line calculator that performs basic arithmetic operations ('+','-','*','/') with zero error handling.
+**'temperatur_convertor.py'** - coverts temperatures between celsius and Fahrenheit with clean decimal formatting 
