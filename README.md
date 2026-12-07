@@ -1,15 +1,14 @@
 # my-first-python-project
-yeh mera pahla python project hai jp maine GitHub pe banaya hai 
+this is my first project I made on GitHub 
 
 
 ## about 
-is project mein maine basic python use karke ek simple interactive program banaya hai 
+in this project I use basic python and made interactive program 
 
 
 ## how to run 
 
-terminal open karo 
-neeche diya hua command run karo 
+open terminal and use command to run 
 
 
 ,,,bash
