@@ -1,4 +1,14 @@
-name = input("what is your name?")
+# my first python project 
+# author: vyoman prajapati 
 
-print("hello",  name )
-print("welcome to my first project |")
+
+print("=" * 45) 
+print("        welcome to my first python project")
+print("=")
+
+name = input("vyoman").strip().tittle()
+
+
+print("hello {vyoman}!")
+print("this is my first python project on github.")
+
