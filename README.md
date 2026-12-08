@@ -27,3 +27,5 @@ welcome to my python repository! here,
 **'calculator.py'** - a command-line calculator that performs basic arithmetic operations ('+','-','*','/') with zero error handling.
 **'temperatur_convertor.py'** - coverts temperatures between celsius and Fahrenheit with clean decimal formatting 
 **'even_odd_checker.py'** - checks whether a given integer is even or odd using the modulus operator.
+**'age_calculator.py'** - calculates the user's approximate age based on their birth year with basic input validation 
+**'quiz_game.py"** - an interactive command-line science and biology quiz game that tracks user score.
