@@ -1,6 +1,8 @@
 # my-first-python-project
 this is my first project I made on GitHub 
 
+##mail me
+nickp13097@icloud.com
 
 ## about 
 in this project I use basic python and made interactive program 
