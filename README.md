@@ -26,3 +26,4 @@ welcome to my python repository! here,
 **'hello.py'** - my very first python script printing a classic greeting.
 **'calculator.py'** - a command-line calculator that performs basic arithmetic operations ('+','-','*','/') with zero error handling.
 **'temperatur_convertor.py'** - coverts temperatures between celsius and Fahrenheit with clean decimal formatting 
+**'even_odd_checker.py'** - checks whether a given integer is even or odd using the modulus operator.
